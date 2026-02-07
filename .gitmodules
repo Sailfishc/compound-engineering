@@ -1,0 +1,9 @@
+[submodule "submodules/anthropic-skills"]
+	path = submodules/anthropic-skills
+	url = https://github.com/anthropics/skills.git
+[submodule "submodules/compound-engineering-plugin"]
+	path = submodules/compound-engineering-plugin
+	url = https://github.com/EveryInc/compound-engineering-plugin.git
+[submodule "submodules/claude-code"]
+	path = submodules/claude-code
+	url = https://github.com/anthropics/claude-code.git

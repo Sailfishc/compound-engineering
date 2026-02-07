@@ -1,0 +1,12 @@
+{
+  "name": "compound-engineering-marketplace",
+  "owner": {
+    "name": "sailfishc",
+    "url": "https://github.com/sailfishc"
+  },
+  "metadata": {
+    "description": "Claude Code plugin marketplace distributing compound-engineering plugins and skills",
+    "version": "1.0.0"
+  },
+  "plugins": []
+}
